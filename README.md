@@ -1,28 +1,29 @@
 # Agostina Daghero – CV
 
-This repository contains my professional CV built with LaTeX.
+CV profesional desarrollado en LaTeX y optimizado para perfiles de desarrollo de software.
 
-## 👩‍💻 Profile
+## Perfil
 
-Junior Android and Java Developer with experience in:
+Mobile Developer especializada actualmente en Android, con experiencia profesional en:
 
-- Kotlin & Jetpack Compose
-- Spring Boot & REST APIs
-- MVVM Architecture
-- Spring Security
-- Firebase & MySQL
+- Kotlin y Jetpack Compose
+- MVVM y Clean Architecture
+- Kotlin Multiplatform (KMP)
+- Retrofit, REST APIs y JSON
+- Git, GitHub y Pull Requests
+- Java y Spring Boot mediante proyecto backend personal
 
-## 📄 Download
+## Proyecto backend destacado
 
-You can download the latest PDF version here:
+**Stock Tracker API** — API REST desarrollada con Java, Spring Boot, Spring Security/JWT, JPA/Hibernate, MySQL, Docker y Swagger.
 
-👉 [Download CV](./Agostina_Daghero_CV.pdf)
+## PDF
 
-## 🛠 Built With
+El PDF compilado se encuentra en:
+
+[Agostina_Daghero_CV.pdf](./Agostina_Daghero_CV.pdf)
+
+## Tecnologías del CV
 
 - LaTeX
-- Overleaf
-
----
-
-Feel free to explore my other repositories for backend and Android projects.
+- PDF con texto seleccionable y legible por ATS
